@@ -17,3 +17,19 @@
 - 💻 Worked on **C# / .NET**
 - 🛒 Worked on **Shopify**
 - 🚀 Working on **Progressive Web Apps (PWA)**
+
+---
+
+## Featured projects
+
+### 💬 GradReach
+**Final year project.** An installable messaging app (PWA) for SZABIST with role-based sign-up, real-time chat, announcements and push notifications.
+
+`React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `Socket.IO` `Tailwind CSS`
+
+### 🎓 GradCourse
+A courses and campus app (PWA) for SZABIST students and faculty, sharing its user accounts with GradReach.
+
+`React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `Tailwind CSS`
+
+*The source code for these projects is currently private.*
