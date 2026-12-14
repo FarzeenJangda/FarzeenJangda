@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Farzeen 👋
 
-<!--
-**FarzeenJangda/FarzeenJangda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Student and developer.**
 
-Here are some ideas to get you started:
+I build with **C# / .NET**, and I've worked on **Shopify**. Right now I'm working on **Progressive Web Apps (PWAs)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+| Area | What I use |
+| --- | --- |
+| Back end and apps | C#, .NET |
+| E-commerce | Shopify |
+| Currently working on | Progressive Web Apps |
